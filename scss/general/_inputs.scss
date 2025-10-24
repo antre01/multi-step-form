@@ -1,0 +1,51 @@
+@use '../variables/' as v;
+
+label {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--dark-blue);
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dark-blue);
+  border: 0.0625rem solid var(--whiteish-purple);
+  border-radius: 0.4375rem;
+  padding: 0.875rem;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+input::placeholder {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--grey);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+  border-color: var(--purple);
+}
+
+input[type="text"].error,
+input[type="email"].error {
+  border-color: var(--red);
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--purple);
+}
+
+fieldset {
+  outline: none;
+  border: none;
+}

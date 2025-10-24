@@ -1,0 +1,29 @@
+@use "../variables/" as v;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu", Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  max-width: 100vw;
+  background: var(--whiteish-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  @include v.breakpoint(small) {
+    align-items: flex-start;
+    background-image: url(/assets/images/bg-sidebar-mobile.svg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: top;
+    padding-bottom: 2rem;
+  }
+}

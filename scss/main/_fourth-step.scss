@@ -1,0 +1,115 @@
+@use "../variables/" as v;
+
+.step-four {
+  height: 100%;
+  width: 442px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @include v.breakpoint(small) {
+    width: 100%;
+    gap: 4rem;
+  }
+
+  .step-four-container {
+    .summary-container {
+      background: var(--white-blue);
+      border-radius: 0.4375rem;
+      padding: 1.25rem 1.5rem;
+
+      .summary {
+        .plan-el,
+        .add-on-el {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          .plan {
+            h2 {
+              letter-spacing: normal;
+              font-size: 1rem;
+              font-weight: 500;
+              color: var(--dark-blue);
+            }
+
+            .change-btn {
+              font-size: 0.875rem;
+              font-weight: 400;
+              text-decoration: underline;
+              text-decoration-thickness: 0.1rem;
+              color: var(--grey);
+              background: transparent;
+            }
+
+            .change-btn:hover {
+              color: var(--purple);
+            }
+          }
+
+          .plan-price {
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: normal;
+            color: var(--dark-blue);
+          }
+
+          .add-on {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .add-on-name {
+              font-size: 0.875rem;
+              letter-spacing: -0.5px;
+            }
+
+            .add-on-price {
+              font-size: 1rem;
+              font-weight: 500;
+              color: var(--dark-blue);
+
+              @include v.breakpoint(small) {
+                font-size: 0.875rem;
+              }
+            }
+          }
+        }
+
+        .plan-el {
+          border-bottom: 0.05rem solid var(--whiteish-purple);
+          padding-bottom: 1.375rem;
+        }
+
+        .add-on-el {
+          padding-top: 1.125rem;
+        }
+      }
+    }
+
+    .total-container {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 1.5rem;
+
+      p {
+        font-size: 0.875rem;
+        letter-spacing: -0.5px;
+      }
+
+      .total-price {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--purple);
+
+        @include v.breakpoint(small) {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}

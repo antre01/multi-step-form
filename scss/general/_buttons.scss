@@ -1,0 +1,51 @@
+@use "../variables/" as v;
+
+button {
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.submit-btn,
+.confirm-btn {
+  width: fit-content;
+  margin-left: auto;
+  font-size: 1rem;
+  font-weight: 500;
+  background: var(--dark-blue);
+  color: var(--white);
+  padding: 1rem 1.5rem;
+  border-radius: 0.4375rem;
+}
+
+.submit-btn:hover {
+  background: hsl(213, 79%, 28%);
+}
+
+.confirm-btn {
+  background: var(--purple);
+}
+
+.confirm-btn:hover {
+  opacity: 0.5;
+}
+
+.back-btn {
+  width: fit-content;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--grey);
+  background: transparent;
+  padding-block: 1rem;
+  border-radius: 0.4375rem;
+}
+
+.back-btn:hover {
+  color: var(--dark-blue);
+}
+
+.buttons-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
